@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-10
+
+### Changed
+
+- **Built on DMVCFramework 3.5.0-silicon final.** 0.7.0 was compiled against a release candidate;
+  this build uses the released framework. No tool, prompt or resource changes.
+
 ## [0.7.0] - 2026-11-06
 
 More of the DBA's toolbox, all in the free edition: nothing here needs the Services Manager.
