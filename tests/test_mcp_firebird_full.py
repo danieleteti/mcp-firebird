@@ -55,7 +55,7 @@ def test_initialize_handshake(raw_client):
     res = r["result"]
     assert res["protocolVersion"] == "2025-03-26"
     assert res["serverInfo"]["name"] == SERVER_NAME
-    assert res["serverInfo"]["version"] == "0.7.0"
+    assert res["serverInfo"]["version"] == "0.7.1"
     if not IS_ENTERPRISE:  # the Enterprise server announces its own, longer, tool list
         instr = res["instructions"]
         assert "read-only" in instr and "fb_analyze_query" in instr
@@ -68,7 +68,7 @@ def test_initialize_handshake_via_stored_result(client):
     # conftest stores the initialize response on the client object.
     res = client.init_result["result"]
     assert res["serverInfo"]["name"] == SERVER_NAME
-    assert res["serverInfo"]["version"] == "0.7.0"
+    assert res["serverInfo"]["version"] == "0.7.1"
     assert res["protocolVersion"] == "2025-03-26"
 
 
